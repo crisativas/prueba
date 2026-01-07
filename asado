@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación a Asado</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #8b0000, #ffb347);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: rgba(0, 0, 0, 0.55);
+      padding: 2rem 2.5rem;
+      border-radius: 16px;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 2.2rem;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .details {
+      margin: 1.5rem 0;
+      text-align: left;
+    }
+    .details strong {
+      display: inline-block;
+      width: 90px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.6rem;
+      background: #ffb347;
+      color: #000;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: #ffd27d;
+    }
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🔥 Invitación a Asado 🔥</h1>
+    <p>Estás invitado/a a compartir un buen asado, risas y algo para tomar.</p>
+
+    <div class="details">
+      <p><strong>📅 Fecha:</strong> Sábado 20</p>
+      <p><strong>⏰ Hora:</strong> 13:00 hs</p>
+      <p><strong>📍 Lugar:</strong> Casa de Juan</p>
+      <p><strong>🥩 Traer:</strong> Ganas de comer</p>
+    </div>
+
+    <a class="btn" href="https://wa.me/5491112345678" target="_blank">Confirmar asistencia</a>
+
+    <footer>
+      <p>¡No faltes! 🔥🥩🍷</p>
+    </footer>
+  </div>
+</body>
+</html>
